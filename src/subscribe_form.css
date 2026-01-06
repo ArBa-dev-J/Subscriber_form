@@ -1,0 +1,68 @@
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+.young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+*{
+    padding: 0;
+}
+
+/* ------------ */
+
+.section__flex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section--bg{
+    background-color: #bef5ff;
+    border-radius:15px;
+    padding-bottom: 20px;
+}
+
+/* --------------- */
+
+
+/* FORM */
+
+.form--padding{
+padding-top: 20px;
+}
+
+.form__input--padding{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.form__submitInput--pos{
+display: flex;
+justify-content: center;
+padding-top: 29px;
+}
+
+
+/* FORM INPUT */
+
+.form__input--form{
+border: none;
+padding: 10px;
+border-radius: 7px;
+}
+
+.form__submit--form{
+padding-left: 120px;
+padding-right: 120px;
+padding-bottom: 10px;
+padding-top: 10px;
+border:none;
+border-radius: 7px;
+background-color: rgb(255, 139, 139);
+color: white;
+}
